@@ -1,0 +1,36 @@
+{
+  "classification_metrics": {
+    "num_samples": 18,
+    "accuracy": 0.7778,
+    "macro_precision": 0.8148,
+    "macro_recall": 0.7963,
+    "macro_f1": 0.7667
+  },
+  "misclassified_count": 4,
+  "misclassified_cases": [
+    {
+      "id": "ex_03",
+      "true_emotion": "frustrated",
+      "predicted_emotion": "sadness",
+      "text": "I kept quiet in the meeting again, even though I had a point to make."
+    },
+    {
+      "id": "ex_05",
+      "true_emotion": "overwhelmed",
+      "predicted_emotion": "exhausted",
+      "text": "I keep re-reading the same paragraph without taking anything in."
+    },
+    {
+      "id": "ex_12",
+      "true_emotion": "relieved",
+      "predicted_emotion": "calm",
+      "text": "Took a short break away from screens and my shoulders finally dropped."
+    },
+    {
+      "id": "ex_17",
+      "true_emotion": "proud",
+      "predicted_emotion": "relieved",
+      "text": "I finally closed one nagging task that had been sitting on my list."
+    }
+  ]
+}
